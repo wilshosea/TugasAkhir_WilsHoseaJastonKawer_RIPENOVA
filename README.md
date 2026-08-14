@@ -1,4 +1,4 @@
-# Perbandingan Arsitektur MobileNetV2 dan EfficientNet-B0 untuk Klasifikasi Tingkat Kematangan Buah Pepaya (Citra RGB)
+# Perbandingan Arsitektur MobileNetV2 dan EfficientNet-B0 Untuk Klasifikasi Tingkat Kematangan Buah Pepaya Berdasarkan Citra RGB.
 
 Proyek Tugas Akhir dengan dua fokus utama: (1) pembersihan dataset Kaggle pepaya (deduplikasi + split anti‑kebocoran), dan (2) perbandingan adil MobileNetV2 vs EfficientNet‑B0 pada dataset bersih.
 
@@ -25,7 +25,7 @@ Proyek Tugas Akhir dengan dua fokus utama: (1) pembersihan dataset Kaggle pepaya
 6. Evaluasi model pada test set bersih:
    - `python evaluasi_model.py`
    - Output: `laporan/mobilenetv2_metrics.json`, `laporan/efficientnetb0_metrics.json`, `laporan/*_cm.png`, dan `laporan/perbandingan_ringkas.json`.
-7. Jalankan aplikasi Streamlit (Bahasa Indonesia):
+7. Jalankan aplikasi Streamlit:
    - `streamlit run app_pepaya.py`
 
 Opsional (ROI pepaya otomatis)
@@ -68,7 +68,7 @@ Tugas_Akhir_Klasifikasi_Pepaya/
 
 ## Catatan Batasan
 - Kelas terbatas pada tiga label: `mature`, `partiallymature`, `unmature`.
-- Model dilatih dari dataset Kaggle pepaya; performa di luar domain tersebut bisa menurun.
+- Model dilatih dari dataset Kaggle pepaya; performa di luar domain tersebut TIDAK BISA.
 - Aplikasi akan menolak memberikan kesimpulan bila kepercayaan prediksi rendah (< 0.60) untuk menjaga validitas.
 
 ## Metodologi Data (Ringkas)
