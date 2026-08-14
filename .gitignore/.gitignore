@@ -1,0 +1,10 @@
+# Abaikan virtual environment
+env/
+venv/
+
+# Abaikan file zip besar
+*.zip
+
+# Abaikan cache python
+__pycache__/
+*.pyc

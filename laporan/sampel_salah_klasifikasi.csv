@@ -1,0 +1,6 @@
+model,nama_file,path,kelas_aktual,prediksi,confidence,status
+mobilenetv2,partiallymature_021.jpg,dataset_pepaya_bersih\test\partiallymature\partiallymature_021.jpg,partiallymature,mature,54.21,Salah
+mobilenetv2,unmature_001.jpg,dataset_pepaya_bersih\test\unmature\unmature_001.jpg,unmature,partiallymature,75.29,Salah
+efficientnetb0,partiallymature_021.jpg,dataset_pepaya_bersih\test\partiallymature\partiallymature_021.jpg,partiallymature,mature,56.31,Salah
+efficientnetb0,partiallymature_097.jpg,dataset_pepaya_bersih\test\partiallymature\partiallymature_097.jpg,partiallymature,mature,69.56,Salah
+efficientnetb0,unmature_001.jpg,dataset_pepaya_bersih\test\unmature\unmature_001.jpg,unmature,partiallymature,72.37,Salah

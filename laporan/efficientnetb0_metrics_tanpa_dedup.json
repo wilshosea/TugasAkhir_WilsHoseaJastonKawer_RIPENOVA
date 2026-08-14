@@ -1,0 +1,44 @@
+{
+  "accuracy": 0.99,
+  "macro_f1": 0.9898230424546214,
+  "weighted_f1": 0.9899772157666894,
+  "auc_ovr": 0.9998585172608943,
+  "auc_ovr_note": null,
+  "classification_report": {
+    "mature": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 33.0
+    },
+    "partiallymature": {
+      "precision": 1.0,
+      "recall": 0.9655172413793104,
+      "f1-score": 0.9824561403508771,
+      "support": 29.0
+    },
+    "unmature": {
+      "precision": 0.9743589743589743,
+      "recall": 1.0,
+      "f1-score": 0.987012987012987,
+      "support": 38.0
+    },
+    "accuracy": 0.99,
+    "macro avg": {
+      "precision": 0.9914529914529915,
+      "recall": 0.9885057471264368,
+      "f1-score": 0.9898230424546214,
+      "support": 100.0
+    },
+    "weighted avg": {
+      "precision": 0.9902564102564102,
+      "recall": 0.99,
+      "f1-score": 0.9899772157666894,
+      "support": 100.0
+    }
+  },
+  "confusion_matrix_png": "laporan\\efficientnetb0_cm_tanpa_dedup.png",
+  "inference_total_sec": 11.631728172302246,
+  "inference_avg_sec": 0.11631728172302246,
+  "model_size_mb": 33.91590976715088
+}

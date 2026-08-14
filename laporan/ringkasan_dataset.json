@@ -1,0 +1,9 @@
+{
+  "source_total_files": 500,
+  "unique_total": 246,
+  "unique_per_class": {
+    "mature": 87,
+    "partiallymature": 56,
+    "unmature": 103
+  }
+}

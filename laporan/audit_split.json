@@ -1,0 +1,29 @@
+{
+  "split_unique_counts": {
+    "train": 148,
+    "val": 49,
+    "test": 49
+  },
+  "per_class": {
+    "train": {
+      "mature": 52,
+      "partiallymature": 34,
+      "unmature": 62
+    },
+    "val": {
+      "mature": 17,
+      "partiallymature": 11,
+      "unmature": 21
+    },
+    "test": {
+      "mature": 18,
+      "partiallymature": 11,
+      "unmature": 20
+    }
+  },
+  "intersections": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  }
+}

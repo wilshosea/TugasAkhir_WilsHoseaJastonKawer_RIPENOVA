@@ -1,0 +1,18 @@
+{
+  "total": 500,
+  "train": {
+    "mature": 101,
+    "partiallymature": 85,
+    "unmature": 114
+  },
+  "val": {
+    "mature": 34,
+    "partiallymature": 28,
+    "unmature": 38
+  },
+  "test": {
+    "mature": 33,
+    "partiallymature": 29,
+    "unmature": 38
+  }
+}

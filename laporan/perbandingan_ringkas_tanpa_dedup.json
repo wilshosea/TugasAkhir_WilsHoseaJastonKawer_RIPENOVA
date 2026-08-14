@@ -1,0 +1,17 @@
+{
+  "compare": {
+    "mobilenetv2": {
+      "accuracy": 0.96,
+      "macro_f1": 0.9601129144804211,
+      "inference_avg_sec": 0.07022313117980956,
+      "model_size_mb": 20.886674880981445
+    },
+    "efficientnetb0": {
+      "accuracy": 0.99,
+      "macro_f1": 0.9898230424546214,
+      "inference_avg_sec": 0.11631728172302246,
+      "model_size_mb": 33.91590976715088
+    }
+  },
+  "recommended_for_deployment": "efficientnetb0"
+}
